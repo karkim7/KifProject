@@ -1,0 +1,6 @@
+{
+  "type": "user",
+  "value": "bad-actor@company.com",
+  "action": "downloading",
+  "target": "sensitive-file.pdf"
+}
